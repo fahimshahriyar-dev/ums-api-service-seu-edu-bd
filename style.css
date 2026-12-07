@@ -152,3 +152,14 @@ body {
   background-color: #3AAA98;
   transition: all 0.3s ease-in-out;
 }
+
+@media (max-width: 500px) {
+  .info-table td {
+    padding: 0.7rem 0.6rem;
+  }
+
+  .info-table td:first-child {
+    width: 1%;
+    white-space: nowrap;
+  }
+}
